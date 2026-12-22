@@ -1,0 +1,9 @@
+type: custom:ha-card-caffe
+nome: Macchina del caffè
+potenza: sensor.caffe_potenza             # i watt
+interruttore: switch.caffe                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.caffe_energia_oggi   # facoltativo: i kWh di oggi
+corrente: sensor.caffe_corrente           # facoltativo: gli ampere
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 1500                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led

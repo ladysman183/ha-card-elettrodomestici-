@@ -1,0 +1,12 @@
+alias: "Macchina del caffè: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.caffe_potenza
+    above: 30
+    for: "01:00:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "☕ Macchina del caffè"
+      message: "La macchina del caffè è accesa da un'ora."
+mode: single
