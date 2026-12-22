@@ -1,0 +1,8 @@
+type: custom:ha-card-lavatrice
+nome: Lavatrice
+tipo: lavatrice                                # oppure asciugatrice
+potenza: sensor.presa_lavatrice_potenza        # i watt della presa
+in_funzione: input_boolean.lavatrice_in_funzione
+da_svuotare: input_boolean.lavatrice_da_svuotare
+energia_ciclo: sensor.lavatrice_energia_ciclo
+tariffa: 0.25                                  # euro per kWh

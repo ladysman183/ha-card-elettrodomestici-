@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="caffe/ha-card-caffe.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="lavatrice/ha-card-lavatrice.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -19,6 +19,7 @@
 | <a href="./circuito"><img src="circuito/anteprima.jpg" width="170"></a> | **[⚡ Elettrodomestici circuito elettronico](./circuito)**<br>La casa dentro un microchip. |
 | <a href="./led"><img src="led/anteprima.jpg" width="170"></a> | **[💡 Elettrodomestici matrice LED](./led)**<br>Un tabellone luminoso per i tuoi consumi. |
 | <a href="./caffe"><img src="caffe/anteprima.jpg" width="170"></a> | **[☕ Macchina del caffè](./caffe)**<br>Il caffè esce sulla dashboard. |
+| <a href="./lavatrice"><img src="lavatrice/anteprima.jpg" width="170"></a> | **[🧺 Lavatrice smart](./lavatrice)**<br>La lavatrice vecchia diventa smart con una presa. |
 
 ## 🚀 Come si usano
 
