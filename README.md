@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="microonde/ha-card-microonde.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="compressore/ha-card-compressore.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -27,6 +27,7 @@
 | <a href="./lavastoviglie"><img src="lavastoviglie/anteprima.jpg" width="170"></a> | **[🍽️ Lavastoviglie smart](./lavastoviglie)**<br>Guarda dentro la lavastoviglie mentre lava. |
 | <a href="./tostapane"><img src="tostapane/anteprima.jpg" width="170"></a> | **[🍞 Tostapane smart](./tostapane)**<br>Il toast salta anche sul telefono. |
 | <a href="./microonde"><img src="microonde/anteprima.jpg" width="170"></a> | **[🥣 Microonde smart](./microonde)**<br>Il piatto gira anche sulla dashboard. |
+| <a href="./compressore"><img src="compressore/anteprima.jpg" width="170"></a> | **[💨 Compressore smart](./compressore)**<br>Vibra, si riempie, e se lo dimentichi acceso lo spegne. |
 
 ## 🚀 Come si usano
 
