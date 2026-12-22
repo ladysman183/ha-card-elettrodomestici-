@@ -1,0 +1,9 @@
+type: custom:ha-card-friggitrice
+nome: Friggitrice ad aria
+potenza: sensor.friggitrice_potenza             # i watt
+interruttore: switch.friggitrice                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.friggitrice_energia_oggi   # facoltativo: i kWh di oggi
+corrente: sensor.friggitrice_corrente           # facoltativo: gli ampere
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 1800                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led
