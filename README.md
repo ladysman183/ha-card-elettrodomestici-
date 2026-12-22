@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="frigo/ha-card-frigo.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="laser/ha-card-laser.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -23,6 +23,7 @@
 | <a href="./friggitrice"><img src="friggitrice/anteprima.jpg" width="170"></a> | **[🍟 Friggitrice ad aria](./friggitrice)**<br>Le patatine saltano davvero. |
 | <a href="./forno"><img src="forno/anteprima.jpg" width="170"></a> | **[🍞 Forno smart](./forno)**<br>Il forno si accende anche sulla dashboard. |
 | <a href="./frigo"><img src="frigo/anteprima.jpg" width="170"></a> | **[🧊 Frigorifero smart](./frigo)**<br>Guarda dentro il frigo dalla dashboard. |
+| <a href="./laser"><img src="laser/anteprima.jpg" width="170"></a> | **[🔥 Incisore laser](./laser)**<br>Il raggio si muove, le scintille volano. |
 
 ## 🚀 Come si usano
 

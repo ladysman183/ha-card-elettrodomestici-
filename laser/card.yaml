@@ -1,0 +1,9 @@
+type: custom:ha-card-laser
+nome: Incisore laser
+potenza: sensor.laser_potenza             # i watt
+interruttore: switch.laser                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.laser_energia_oggi   # facoltativo: i kWh di oggi
+corrente: sensor.laser_corrente           # facoltativo: gli ampere
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 1000                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led

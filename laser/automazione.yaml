@@ -1,0 +1,12 @@
+alias: "Incisore laser: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.laser_potenza
+    above: 5
+    for: "00:30:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🔥 Incisore laser"
+      message: "Il laser è acceso da 30 minuti: vai a controllare."
+mode: single
