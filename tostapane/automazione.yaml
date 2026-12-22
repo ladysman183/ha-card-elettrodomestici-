@@ -1,0 +1,15 @@
+alias: "Tostapane smart: spegni se dimenticato"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.tostapane_potenza
+    above: 50
+    for: "00:10:00"
+actions:
+  - action: switch.turn_off
+    target:
+      entity_id: switch.tostapane
+  - action: notify.notify
+    data:
+      title: "🍞 Tostapane smart"
+      message: "Il tostapane andava da 10 minuti: l'ho spento."
+mode: single
