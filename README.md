@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="laser/ha-card-laser.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="lavastoviglie/ha-card-lavastoviglie.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -24,6 +24,7 @@
 | <a href="./forno"><img src="forno/anteprima.jpg" width="170"></a> | **[🍞 Forno smart](./forno)**<br>Il forno si accende anche sulla dashboard. |
 | <a href="./frigo"><img src="frigo/anteprima.jpg" width="170"></a> | **[🧊 Frigorifero smart](./frigo)**<br>Guarda dentro il frigo dalla dashboard. |
 | <a href="./laser"><img src="laser/anteprima.jpg" width="170"></a> | **[🔥 Incisore laser](./laser)**<br>Il raggio si muove, le scintille volano. |
+| <a href="./lavastoviglie"><img src="lavastoviglie/anteprima.jpg" width="170"></a> | **[🍽️ Lavastoviglie smart](./lavastoviglie)**<br>Guarda dentro la lavastoviglie mentre lava. |
 
 ## 🚀 Come si usano
 

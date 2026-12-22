@@ -1,0 +1,15 @@
+alias: "Lavastoviglie smart: lavaggio finito"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.lavastoviglie_potenza
+    below: 5
+    for: "00:10:00"
+conditions:
+  - condition: template
+    value_template: "{{ trigger.from_state is not none and trigger.from_state.state not in ['unavailable', 'unknown'] }}"
+actions:
+  - action: notify.notify
+    data:
+      title: "🍽️ Lavastoviglie"
+      message: "I piatti sono puliti!"
+mode: single
