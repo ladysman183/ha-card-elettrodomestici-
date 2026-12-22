@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="clima/ha-card-clima.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="impastatrice/ha-card-impastatrice.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -29,6 +29,7 @@
 | <a href="./microonde"><img src="microonde/anteprima.jpg" width="170"></a> | **[🥣 Microonde smart](./microonde)**<br>Il piatto gira anche sulla dashboard. |
 | <a href="./compressore"><img src="compressore/anteprima.jpg" width="170"></a> | **[💨 Compressore smart](./compressore)**<br>Vibra, si riempie, e se lo dimentichi acceso lo spegne. |
 | <a href="./clima"><img src="clima/anteprima.jpg" width="170"></a> | **[❄️ Climatizzatore smart](./clima)**<br>D'estate nevica, d'inverno diventa arancione. |
+| <a href="./impastatrice"><img src="impastatrice/anteprima.jpg" width="170"></a> | **[🍰 Robot da cucina](./impastatrice)**<br>La planetaria impasta davvero. |
 
 ## 🚀 Come si usano
 

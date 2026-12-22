@@ -1,0 +1,12 @@
+alias: "Robot da cucina: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.impastatrice_potenza
+    above: 20
+    for: "00:30:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🍰 Robot da cucina"
+      message: "La planetaria impasta da 30 minuti."
+mode: single
