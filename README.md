@@ -1,14 +1,18 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
+<p align="center"><img src="pixel/ha-card-pixel.gif" width="420" alt="Ultima card pubblicata"></p>
+
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
 > 🆕 **Aggiungo card nuove quasi ogni giorno.** Lascia una ⭐ per ritrovarle!
 
-🎨 Quasi tutte hanno **3 stili** nello stesso file: tech, cartoon con gli occhi e industriale con la lancetta.
+🎨 Quasi tutte hanno **3 stili** nello stesso file: tech, pixel anni 90 e industriale con la lancetta.
 
 ## 📚 Le card
 
-La prima arriva tra pochi giorni!
+| | |
+|---|---|
+| <a href="./pixel"><img src="pixel/anteprima.jpg" width="170"></a> | **[👾 Elettrodomestici pixel anni 90](./pixel)**<br>La tua casa diventa un videogioco. |
 
 ## 🚀 Come si usano
 
