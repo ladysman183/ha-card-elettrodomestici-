@@ -1,0 +1,12 @@
+alias: "Frigorifero smart: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.frigo_potenza
+    above: 40
+    for: "03:00:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🧊 Frigorifero smart"
+      message: "Il frigo lavora senza sosta da 3 ore: porta aperta o guarnizione rovinata?"
+mode: single
