@@ -1,0 +1,12 @@
+alias: "Climatizzatore smart: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.clima_potenza
+    above: 50
+    for: "04:00:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "❄️ Climatizzatore smart"
+      message: "Il clima è acceso da 4 ore."
+mode: single

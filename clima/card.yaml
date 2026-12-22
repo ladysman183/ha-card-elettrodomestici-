@@ -1,0 +1,10 @@
+type: custom:ha-card-clima
+nome: Climatizzatore
+potenza: sensor.clima_potenza             # i watt
+interruttore: switch.clima                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.clima_energia_oggi   # facoltativo: i kWh di oggi
+temperatura: sensor.clima_temperatura     # facoltativo
+climatizzatore: climate.clima              # facoltativo: neve o aria calda
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 1500                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led
