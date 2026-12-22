@@ -1,0 +1,12 @@
+alias: "Piastra BBQ: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.piastra_potenza
+    above: 50
+    for: "01:30:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🥩 Piastra BBQ"
+      message: "La piastra è accesa da un'ora e mezza."
+mode: single

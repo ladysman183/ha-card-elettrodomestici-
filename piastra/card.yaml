@@ -1,0 +1,9 @@
+type: custom:ha-card-piastra
+nome: Piastra BBQ
+potenza: sensor.piastra_potenza             # i watt
+interruttore: switch.piastra                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.piastra_energia_oggi   # facoltativo: i kWh di oggi
+corrente: sensor.piastra_corrente           # facoltativo: gli ampere
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 2200                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led
