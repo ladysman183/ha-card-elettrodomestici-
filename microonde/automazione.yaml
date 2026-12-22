@@ -1,0 +1,12 @@
+alias: "Microonde smart: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.microonde_potenza
+    above: 100
+    for: "00:20:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🥣 Microonde smart"
+      message: "Il microonde va da 20 minuti: controlla!"
+mode: single
