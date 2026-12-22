@@ -1,0 +1,15 @@
+alias: "Scalda bagno: spegni se dimenticato"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.scaldabagno_potenza
+    above: 50
+    for: "00:45:00"
+actions:
+  - action: switch.turn_off
+    target:
+      entity_id: switch.scaldabagno
+  - action: notify.notify
+    data:
+      title: "🛁 Scalda bagno"
+      message: "Lo scalda bagno era acceso da 45 minuti: l'ho spento."
+mode: single

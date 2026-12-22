@@ -1,0 +1,9 @@
+type: custom:ha-card-scaldabagno
+nome: Scalda bagno
+potenza: sensor.scaldabagno_potenza             # i watt
+interruttore: switch.scaldabagno                # facoltativo: il tasto accendi/spegni
+energia_oggi: sensor.scaldabagno_energia_oggi   # facoltativo: i kWh di oggi
+temperatura: sensor.scaldabagno_temperatura     # facoltativo
+tariffa: 0.25                            # euro per kWh, guarda la tua bolletta
+massimo: 1500                            # watt massimi del tuo apparecchio
+stile: tech                              # tech, pixel, tecnico, circuito, mattoncini o led
