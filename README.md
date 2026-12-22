@@ -1,18 +1,23 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="pixel/ha-card-pixel.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="led/ha-card-led.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
 > 🆕 **Aggiungo card nuove quasi ogni giorno.** Lascia una ⭐ per ritrovarle!
 
-🎨 Quasi tutte hanno **3 stili** nello stesso file: tech, pixel anni 90 e industriale con la lancetta.
+🎨 Quasi tutte hanno **6 stili** nello stesso file: tech, pixel, disegno tecnico, circuito, mattoncini e LED.
 
 ## 📚 Le card
 
 | | |
 |---|---|
 | <a href="./pixel"><img src="pixel/anteprima.jpg" width="170"></a> | **[👾 Elettrodomestici pixel anni 90](./pixel)**<br>La tua casa diventa un videogioco. |
+| <a href="./tecnico"><img src="tecnico/anteprima.jpg" width="170"></a> | **[📐 Elettrodomestici disegno tecnico](./tecnico)**<br>La tua casa sul tavolo da disegno. |
+| <a href="./radiografia"><img src="radiografia/anteprima.jpg" width="170"></a> | **[🩻 Elettrodomestici ai raggi X](./radiografia)**<br>Guarda cosa c'è dentro, senza smontare niente. |
+| <a href="./mattoncini"><img src="mattoncini/anteprima.jpg" width="170"></a> | **[🧱 Elettrodomestici di mattoncini](./mattoncini)**<br>Il gioco di quando eri bambino, sulla dashboard. |
+| <a href="./circuito"><img src="circuito/anteprima.jpg" width="170"></a> | **[⚡ Elettrodomestici circuito elettronico](./circuito)**<br>La casa dentro un microchip. |
+| <a href="./led"><img src="led/anteprima.jpg" width="170"></a> | **[💡 Elettrodomestici matrice LED](./led)**<br>Un tabellone luminoso per i tuoi consumi. |
 
 ## 🚀 Come si usano
 

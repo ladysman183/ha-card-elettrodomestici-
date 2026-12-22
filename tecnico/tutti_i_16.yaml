@@ -1,0 +1,150 @@
+# Una vista con tutti e 16: cancella quelli che non hai e metti i tuoi sensori
+title: Disegno tecnico
+path: tecnico
+icon: mdi:home-lightning-bolt
+type: sections
+max_columns: 4
+sections:
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: lavatrice
+    potenza: sensor.lavatrice_potenza
+    interruttore: switch.lavatrice
+    energia_oggi: sensor.lavatrice_energia
+    tariffa: 0.25
+    massimo: 2200
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: lavastoviglie
+    potenza: sensor.lavastoviglie_potenza
+    interruttore: switch.lavastoviglie
+    energia_oggi: sensor.lavastoviglie_energia
+    tariffa: 0.25
+    massimo: 2200
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: forno
+    potenza: sensor.forno_potenza
+    interruttore: switch.forno
+    energia_oggi: sensor.forno_energia
+    tariffa: 0.25
+    massimo: 3500
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: microonde
+    potenza: sensor.microonde_potenza
+    interruttore: switch.microonde
+    energia_oggi: sensor.microonde_energia
+    tariffa: 0.25
+    massimo: 1200
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: friggitrice
+    potenza: sensor.friggitrice_potenza
+    interruttore: switch.friggitrice
+    energia_oggi: sensor.friggitrice_energia
+    tariffa: 0.25
+    massimo: 1800
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: piastra
+    potenza: sensor.piastra_potenza
+    interruttore: switch.piastra
+    energia_oggi: sensor.piastra_energia
+    tariffa: 0.25
+    massimo: 2200
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: caffe
+    potenza: sensor.caffe_potenza
+    interruttore: switch.caffe
+    energia_oggi: sensor.caffe_energia
+    tariffa: 0.25
+    massimo: 1500
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: tostapane
+    potenza: sensor.tostapane_potenza
+    interruttore: switch.tostapane
+    energia_oggi: sensor.tostapane_energia
+    tariffa: 0.25
+    massimo: 1000
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: impastatrice
+    potenza: sensor.impastatrice_potenza
+    interruttore: switch.impastatrice
+    energia_oggi: sensor.impastatrice_energia
+    tariffa: 0.25
+    massimo: 1500
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: frigo
+    potenza: sensor.frigo_potenza
+    energia_oggi: sensor.frigo_energia
+    tariffa: 0.25
+    massimo: 250
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: clima
+    potenza: sensor.clima_potenza
+    interruttore: switch.clima
+    energia_oggi: sensor.clima_energia
+    tariffa: 0.25
+    massimo: 1500
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: scaldabagno
+    potenza: sensor.scaldabagno_potenza
+    interruttore: switch.scaldabagno
+    energia_oggi: sensor.scaldabagno_energia
+    tariffa: 0.25
+    massimo: 1500
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: ventola
+    potenza: sensor.ventola_potenza
+    interruttore: switch.ventola
+    energia_oggi: sensor.ventola_energia
+    tariffa: 0.25
+    massimo: 40
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: laser
+    potenza: sensor.laser_potenza
+    interruttore: switch.laser
+    energia_oggi: sensor.laser_energia
+    tariffa: 0.25
+    massimo: 1000
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: compressore
+    potenza: sensor.compressore_potenza
+    interruttore: switch.compressore
+    energia_oggi: sensor.compressore_energia
+    tariffa: 0.25
+    massimo: 2200
+- type: grid
+  cards:
+  - type: custom:ha-card-tecnico
+    elettrodomestico: piscina
+    potenza: sensor.piscina_potenza
+    interruttore: switch.piscina
+    energia_oggi: sensor.piscina_energia
+    tariffa: 0.25
+    massimo: 1000
