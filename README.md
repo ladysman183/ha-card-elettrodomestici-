@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="piastra/ha-card-piastra.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="piscina/ha-card-piscina.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -33,6 +33,7 @@
 | <a href="./scaldabagno"><img src="scaldabagno/anteprima.jpg" width="170"></a> | **[🛁 Scalda bagno](./scaldabagno)**<br>Bagno caldo prima della doccia, e si spegne da solo. |
 | <a href="./ventola"><img src="ventola/anteprima.jpg" width="170"></a> | **[🌀 Ventola PC e server](./ventola)**<br>La ventola gira in diretta con le luci RGB. |
 | <a href="./piastra"><img src="piastra/anteprima.jpg" width="170"></a> | **[🥩 Piastra BBQ](./piastra)**<br>La grigliata sulla dashboard. |
+| <a href="./piscina"><img src="piscina/anteprima.jpg" width="170"></a> | **[🏊 Pompa piscina](./piscina)**<br>L'acqua scorre nei tubi. |
 
 ## 🚀 Come si usano
 

@@ -1,0 +1,13 @@
+alias: "Pompa piscina: orario di filtrazione"
+triggers:
+  - trigger: time
+    at: "10:00:00"
+    id: accendi
+  - trigger: time
+    at: "16:00:00"
+    id: spegni
+actions:
+  - action: "switch.turn_{{ 'on' if trigger.id == 'accendi' else 'off' }}"
+    target:
+      entity_id: switch.piscina
+mode: queued
