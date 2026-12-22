@@ -1,0 +1,12 @@
+alias: "Ventola PC e server: avviso temperatura"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.ventola_temperatura
+    above: 65
+    for: "00:05:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🌡️ Il server scalda"
+      message: "Temperatura {{ states('sensor.ventola_temperatura') }} °C"
+mode: single

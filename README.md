@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="scaldabagno/ha-card-scaldabagno.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="ventola/ha-card-ventola.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -31,6 +31,7 @@
 | <a href="./clima"><img src="clima/anteprima.jpg" width="170"></a> | **[❄️ Climatizzatore smart](./clima)**<br>D'estate nevica, d'inverno diventa arancione. |
 | <a href="./impastatrice"><img src="impastatrice/anteprima.jpg" width="170"></a> | **[🍰 Robot da cucina](./impastatrice)**<br>La planetaria impasta davvero. |
 | <a href="./scaldabagno"><img src="scaldabagno/anteprima.jpg" width="170"></a> | **[🛁 Scalda bagno](./scaldabagno)**<br>Bagno caldo prima della doccia, e si spegne da solo. |
+| <a href="./ventola"><img src="ventola/anteprima.jpg" width="170"></a> | **[🌀 Ventola PC e server](./ventola)**<br>La ventola gira in diretta con le luci RGB. |
 
 ## 🚀 Come si usano
 
