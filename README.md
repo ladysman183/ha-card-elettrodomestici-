@@ -1,6 +1,6 @@
 # 🔌 Card elettrodomestici · Home Assistant
 
-<p align="center"><img src="friggitrice/ha-card-friggitrice.gif" width="420" alt="Ultima card pubblicata"></p>
+<p align="center"><img src="forno/ha-card-forno.gif" width="420" alt="Ultima card pubblicata"></p>
 
 **Forno, frigo, caffè, lavatrice e tanti altri, animati**, sulla tua dashboard. Gratis e in italiano. 🇮🇹
 
@@ -21,6 +21,7 @@
 | <a href="./caffe"><img src="caffe/anteprima.jpg" width="170"></a> | **[☕ Macchina del caffè](./caffe)**<br>Il caffè esce sulla dashboard. |
 | <a href="./lavatrice"><img src="lavatrice/anteprima.jpg" width="170"></a> | **[🧺 Lavatrice smart](./lavatrice)**<br>La lavatrice vecchia diventa smart con una presa. |
 | <a href="./friggitrice"><img src="friggitrice/anteprima.jpg" width="170"></a> | **[🍟 Friggitrice ad aria](./friggitrice)**<br>Le patatine saltano davvero. |
+| <a href="./forno"><img src="forno/anteprima.jpg" width="170"></a> | **[🍞 Forno smart](./forno)**<br>Il forno si accende anche sulla dashboard. |
 
 ## 🚀 Come si usano
 

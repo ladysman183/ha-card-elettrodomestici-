@@ -1,0 +1,12 @@
+alias: "Forno smart: avviso acceso da troppo"
+triggers:
+  - trigger: numeric_state
+    entity_id: sensor.forno_potenza
+    above: 100
+    for: "02:00:00"
+actions:
+  - action: notify.notify
+    data:
+      title: "🍞 Forno smart"
+      message: "Il forno è acceso da 2 ore. Tutto sotto controllo?"
+mode: single
